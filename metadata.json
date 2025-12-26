@@ -1,0 +1,5 @@
+{
+  "name": "EtanolLog - Sistema de Gestão de Cargas e Filas",
+  "description": "Sistema especializado para controle de programação de cargas de etanol com gestão rigorosa de filas para frotistas e terceiros, priorizando ordem de chegada/descarga.",
+  "requestFramePermissions": []
+}
